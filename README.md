@@ -46,9 +46,6 @@ The project was completed in three tasks as part of the SWYNEX Technologies inte
 ## Dashboard Preview
 <img width="1410" height="710" alt="Screenshot 2026-12-26 004715" src="https://github.com/user-attachments/assets/a05f32b1-e142-4928-952c-d874b463053d" />
 
-
-![Loan Approval & Credit Risk Analysis Dashboard](Loan_Approval_Dashboard_Screenshot.png)
-
 ## Key Business Insights
 
 1. The loan approval rate was 64.28%, while the rejection rate was 35.72%.
@@ -79,8 +76,8 @@ SWYNEX-Interactive-Dashboard/
 
 ## Internship Details
 - Organization: SWYNEX Technologies
-- Role: Python Intern
-- Project: Loan Approval & Credit Risk Analysis
+- Role: Data Analyst Intern
+- Project: Loan Approval Analysis
 - Tasks: Task 1, Task 2, and Task 3
 
 ## Connect With Me
