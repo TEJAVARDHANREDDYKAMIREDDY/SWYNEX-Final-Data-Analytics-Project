@@ -1,203 +1,89 @@
-# SWYNEX – Loan Approval Data Analysis
+# Loan Approval & Credit Risk Analysis
 
 ## Project Overview
+This project focuses on analyzing loan application data to understand applicant profiles, loan approval patterns, and credit risk factors using Python and Power BI.
 
-This project was completed as part of **Task 1 – Data Cleaning & Preparation** and **Task 2 – Exploratory Data Analysis (EDA)** of the SWYNEX Technologies Python Internship.
+The project was completed in three tasks as part of the SWYNEX Technologies internship.
 
-The main objective is to clean and prepare a raw loan applicant dataset, perform exploratory data analysis, identify important trends and patterns, and generate meaningful business insights related to loan approval.
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Power BI
+- Power Query
+- DAX
 
-## Tools & Technologies Used
+## Dataset Overview
+- Total Records: 20,000
+- Total Columns: 39
 
-- **Python** – Data analysis and programming
-- **Pandas** – Data manipulation and cleaning
-- **NumPy** – Numerical operations
-- **Matplotlib** – Data visualization
-- **Seaborn** – Statistical visualization
-- **Google Colab** – Development environment
-- **GitHub** – Project documentation and version control
+## Tasks Completed
 
-## Dataset Description
+### Task 1: Data Cleaning & Preparation
+- Loaded and inspected the loan approval dataset using Pandas.
+- Checked missing values, duplicate records, and data types.
+- Handled missing values using appropriate methods such as median, mode, and zero replacement based on business logic.
+- Analyzed collateral and property-related missing values.
+- Recalculated the Loan-to-Value (LTV) ratio.
+- Validated the cleaned dataset.
 
-The project uses a Loan Approval Prediction dataset containing **20,000 records and 39 columns**.
+### Task 2: Exploratory Data Analysis (EDA)
+- Performed exploratory data analysis using Python.
+- Analyzed loan approval and rejection patterns.
+- Studied applicant demographics, employment, education, and loan purposes.
+- Examined credit scores, interest rates, loan amounts, and loan tenure.
+- Created visualizations using Matplotlib and Seaborn.
+- Identified important patterns and business insights from the dataset.
 
-The dataset includes applicant information such as:
+### Task 3: Interactive Dashboard
+- Developed an interactive Power BI dashboard.
+- Presented key loan application trends and analysis visually.
+- Used interactive slicers to explore data across different applicant categories.
+- Designed the dashboard to communicate important findings clearly.
 
-- Age, Gender, Education and Employment Type
-- Monthly Income and Annual Income
-- Bank Balance, Savings and Investments
-- Credit Score and Credit History
-- Loan Amount and Loan Tenure
-- Interest Rate and Debt-to-Income Ratio
-- Collateral and Property Value
-- Loan Status (Approved / Rejected)
+## Dashboard Preview
+<img width="1410" height="710" alt="Screenshot 2026-12-26 004715" src="https://github.com/user-attachments/assets/a05f32b1-e142-4928-952c-d874b463053d" />
 
----
 
-# Task 1 – Data Cleaning & Preparation
-
-## Data Cleaning Steps
-
-1. Loaded the raw CSV dataset using Pandas.
-2. Inspected dataset structure, data types and missing values.
-3. Replaced missing `Other_Income` and `Investments` values with 0.
-4. Filled missing `Bank_Balance`, `Credit_Score` and `Interest_Rate` using median.
-5. Filled missing `Tax_Return_Filed` using mode.
-6. Analyzed missing `Property_Value` based on collateral status.
-7. Replaced missing property values with 0 for applicants without collateral.
-8. Filled remaining missing property values using median for applicants with collateral.
-9. Replaced missing `Collateral_Value` with 0 for applicants without collateral.
-10. Recalculated the `Loan_to_Value` ratio.
-11. Performed final data validation and missing-value checks.
-
-**LTV Formula:**
-
-LTV = (Loan Amount / Collateral Value) × 100
-
-## Task 1 Outcome
-
-Successfully cleaned and prepared the loan applicant dataset for further analysis by handling missing values and recalculating derived values.
-
----
-
-# Task 2 – Exploratory Data Analysis (EDA)
-
-## EDA Objectives
-
-- Calculate important business KPIs.
-- Analyze loan approval and rejection patterns.
-- Understand applicant demographics and financial profiles.
-- Identify relationships between financial factors and loan status.
-- Create visualizations to communicate findings.
-- Generate meaningful business insights.
-
-## Key Performance Indicators (KPIs)
-
-The following 8 KPIs were calculated:
-
-1. Total Loan Applications
-2. Total Approved Applications
-3. Total Rejected Applications
-4. Loan Approval Rate
-5. Loan Rejection Rate
-6. Average Loan Amount
-7. Average Credit Score
-8. Average Interest Rate
-
-## Data Visualizations
-
-Created the following 8 charts using Matplotlib and Seaborn:
-
-1. Loan Status Distribution – Pie Chart
-2. Age Group Distribution – Bar Chart
-3. Loan Approval by Employment Type – Bar Chart
-4. Credit Score vs Loan Status – Bar Chart
-5. Debt-to-Income vs Loan Status – Box Plot
-6. Loan Approval by Collateral – Bar Chart
-7. Average Loan Amount by Loan Purpose – Bar Chart
-8. Average Interest Rate by Loan Purpose – Bar Chart
+![Loan Approval & Credit Risk Analysis Dashboard](Loan_Approval_Dashboard_Screenshot.png)
 
 ## Key Business Insights
 
-Based on the exploratory data analysis, the following insights were identified:
-
-**1. Loan Status Distribution**
-
-- 64.3% of loan applications were approved.
-- 35.7% of applications were rejected.
-- The approval rate was higher than the rejection rate.
-
-**2. Age Group Analysis**
-
-- Applicants aged 25–35 submitted the highest number of applications.
-- Applicants above 55 submitted the lowest number of applications.
-
-**3. Employment Type Analysis**
-
-- Private-sector applicants had the highest number of approved applications (6,623).
-- Unemployed applicants had the lowest number of approved applications (42).
-
-**4. Credit Score Analysis**
-
-- Approved applicants had an average credit score of 659.
-- Rejected applicants had an average credit score of 521.
-- Higher credit scores were associated with more loan approvals.
-
-**5. Debt-to-Income Analysis**
-
-- Approved applicants generally had lower Debt-to-Income (DTI) values.
-- Rejected applicants showed higher DTI values.
-- Higher debt burden was associated with loan rejection.
-
-**6. Collateral Analysis**
-
-- 7,980 applicants had collateral.
-- 4,876 applicants had no collateral.
-
-**7. Loan Purpose Analysis**
-
-- Home loans had the highest average loan amount of 3,758,618.
-- Medical loans had the lowest average loan amount of 423,798.
-
-**8. Education Analysis**
-
-- Graduates submitted the highest number of applications (4,769).
-- PhD applicants submitted the lowest number of applications (447).
-
-**9. Loan Tenure Analysis**
-
-- Home loans had the highest average loan tenure of 22.27.
-- Medical loans had the lowest average loan tenure of 3.22.
-
-## Business Recommendations
-
-- Consider credit score as an important factor during loan evaluation.
-- Carefully evaluate applicants with high Debt-to-Income ratios.
-- Analyze loan approval patterns across different employment categories.
-- Consider loan purpose and loan tenure when assessing loan applications.
-- Evaluate collateral information as part of the overall risk assessment.
-
-## Key Learnings
-
-- Gained practical experience in data cleaning using Pandas.
-- Learned to handle missing numerical and categorical values.
-- Improved understanding of EDA techniques.
-- Practiced calculating business KPIs.
-- Learned to create charts using Matplotlib and Seaborn.
-- Developed the ability to identify trends and patterns in datasets.
-- Improved analytical thinking and business insight generation.
+1. The loan approval rate was 64.28%, while the rejection rate was 35.72%.
+2. Applicants aged 26–35 submitted the highest number of loan applications.
+3. Private-sector employees formed the largest employment group among applicants.
+4. Approved applicants had a higher average credit score (659.81) than rejected applicants (521.89).
+5. Around 62.07% of applicants had collateral, while 37.93% had no collateral.
+6. Home loans recorded the highest average loan amount (approximately 3.76M).
+7. Medical loans recorded the lowest average loan amount (approximately 428.80K).
+8. Graduate applicants represented the largest education group.
+9. Home loans had the longest average tenure (22.27 years), while medical loans had the shortest (3.22 years).
+10. Male applicants accounted for a larger number of applications than female applicants.
 
 ## Project Outcome
-
-Successfully completed data cleaning and exploratory data analysis on a loan applicant dataset containing 20,000 records and 39 columns.
-
-The project helped identify important patterns related to loan approval, applicant demographics, credit scores, debt-to-income ratios, collateral, loan amounts and loan tenure.
-
-The cleaned dataset and EDA findings provide a foundation for understanding loan application patterns and supporting data-driven business decisions.
+Successfully completed data cleaning, exploratory data analysis, and interactive dashboard development. Gained practical experience in Python-based data analysis and Power BI visualization.
 
 ## Repository Structure
-
 ```text
-SWYNEX-Exploratory-Data-Analysis/
+SWYNEX-Interactive-Dashboard/
 │
 ├── Loan Approval Prediction Dataset1.csv
 ├── Cleaned_Loan_Approval_Prediction_Dataset.xlsx
 ├── SWYNEX_Exploratory_Data_Analysis.ipynb
+├── SWYNEX_Loan_Approval_Dashboard.pbix
+│
 └── README.md
 ```
 
-## Internship Information
+## Internship Details
+- Organization: SWYNEX Technologies
+- Role: Python Intern
+- Project: Loan Approval & Credit Risk Analysis
+- Tasks: Task 1, Task 2, and Task 3
 
-- **Organization:** SWYNEX Technologies
-- **Internship:** Python Internship
-- **Tasks:** Task 1 – Data Cleaning & Preparation; Task 2 – Exploratory Data Analysis
-- **Domain:** Data Analytics / Python
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/teja-varedhan-reddy-kamireddy-2869a3359/
 
-## Conclusion
-
-Through these two tasks, I gained hands-on experience in preparing raw data, performing exploratory analysis, creating meaningful visualizations and generating business insights using Python.
-
-This project strengthened my practical knowledge of Python, Pandas, NumPy, Matplotlib and Seaborn.
-
----
-
-**#SWYNEX #PythonInternship #ExploratoryDataAnalysis #DataCleaning #Python #Pandas #NumPy #Matplotlib #Seaborn #DataAnalytics**
+#Python #PowerBI #DataAnalytics #EDA #LoanApproval #SWYNEX
