@@ -1,4 +1,4 @@
-# Loan Approval & Credit Risk Analysis
+# Loan Approval Analysis Project
 
 ## Project Overview
 This project focuses on analyzing loan application data to understand approval patterns and applicant risk factors. The objective is to transform raw data into meaningful insights that can support better business decision-making.
