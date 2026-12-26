@@ -58,7 +58,9 @@ The Power BI dashboard provides an interactive view of loan application patterns
 ## Conclusion
 This project provided practical experience in data cleaning, exploratory data analysis, data visualization, and business insight generation. The findings can help stakeholders better understand loan application trends and support data-driven analysis.
 
-## Project By
-**Teja Vardhan Reddy**
+## Prepared By
+**Kamireddy Teja Vardhan Reddy**
 
 **Internship Organization:** SWYNEX Technologies
+
+LinkedIn: https://www.linkedin.com/in/teja-varedhan-reddy-kamireddy-2869a3359/
